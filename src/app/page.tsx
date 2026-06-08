@@ -234,8 +234,8 @@ export default function LandingPage() {
         {
           src: "http://img.b2bpic.net/free-photo/shocked-man-vr-goggles_23-2147805642.jpg",          alt: "Customer Avatar 5"},
       ]}
-      ratingAnimation="blur-reveal"
-      avatarsAnimation="blur-reveal"
+      ratingAnimation="slide-up"
+      avatarsAnimation="slide-up"
     />
   </div>
 
@@ -252,7 +252,7 @@ export default function LandingPage() {
       ]}
       sideTitle="Your Questions, Answered."
       sideDescription="Find quick answers to the most common questions about the DigitalPro landing page template. If you can't find what you're looking for, feel free to reach out to us directly."
-      faqsAnimation="blur-reveal"
+      faqsAnimation="slide-up"
       textPosition="left"
     />
   </div>
@@ -263,12 +263,14 @@ export default function LandingPage() {
       background={{
         variant: "sparkles-gradient"}}
       tag="Questions?"
+      tagAnimation="slide-up"
       title="Ready to Boost Your Sales?"
       description="Don't miss out on the opportunity to transform your digital product launches. Get DigitalPro today and start converting like never before. Our team is here to help you get started."
       buttons={[
         {
           text: "Get DigitalPro Now",          href: "#pricing"},
       ]}
+      buttonAnimation="slide-up"
     />
   </div>
 
